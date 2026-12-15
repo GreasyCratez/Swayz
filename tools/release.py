@@ -207,7 +207,7 @@ SHA-256:
 - [x] Offline first: the plugin repo's own tests (DSP checks, Akai SDK validation + host_sim{linux}); skin previewed offline
 - [{dv}] Device-verified, or marked "offline only" above (device, MPC OS version, date)
 - [x] Catalog-conformant (`catalog_check.py --catalog` OK, above)
-- [ ] No manufacturer names or logos in the skin art, screenshot or plugin name (descriptive "X-style" in summary/tags is fine)
+- [x] No manufacturer names or logos in the skin art, screenshot or plugin name (descriptive "X-style" in summary/tags is fine)
 - [{dv}] New catalog entry: `tested.json` in the plugin repo with device and MPC OS version, to be Verified
 - [x] Opened from a topic branch, one entry, check output and SHA-256 above, screenshot pinned to tag `{tag}`{shotnote}
 - [x] No docs needed: {verbl} one catalog entry only

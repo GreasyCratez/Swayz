@@ -16,3 +16,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local demo renders from tests/measure.cpp (kept out of the repo, 21 MB)
+docs/demo-audio/

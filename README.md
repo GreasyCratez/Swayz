@@ -97,7 +97,7 @@ even phaser) and **Square Warble** (a chorus that hops between two pitches). The
 * **Bent: Leaky Buckets** a dark, gritty, hissy chorus with a little of every bend.
 
 Every program is level-matched to the dry signal: the house level check (plucks and a pad, K-weighted, 2026-12-13)
-puts all sixteen between -2.0 and +1.4 dB of bypass. Renders of every program are in [docs/demo-audio/](docs/demo-audio/).
+puts all sixteen between -2.0 and +1.4 dB of bypass.
 
 ## MPC Sample knobs
 
@@ -130,7 +130,7 @@ build/measure build/native/swayz.dylib docs/demo-audio     # .so on Linux
 ```
 
 `tests/measure.cpp` checks each mode's notch positions, feedback, linked vs free stereo, the chorus wobble, clicks
-when controls jump, the worst-case level and CPU, and renders every program to `docs/demo-audio/`. The skin is drawn
+when controls jump, the worst-case level and CPU, and renders every program to `docs/demo-audio/` (local only, not committed). The skin is drawn
 in code by `tools/make_skin.py` (renders in `docs/skin-preview/`). Design notes and the crash hardening:
 [docs/DESIGN.md](docs/DESIGN.md).
 
