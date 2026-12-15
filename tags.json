@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "swayz",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": [
+    "phaser",
+    "flanger",
+    "chorus",
+    "stereo",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "phaser",
+    "flanger",
+    "chorus",
+    "stereo"
+  ],
+  "vst3": "Fx|Modulation"
+}

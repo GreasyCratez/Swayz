@@ -1,0 +1,38 @@
+{
+  "qlinkGroups": "columns",
+  "kit": { "theme": "blue", "accent": "ff5174a0" },
+  "pages": [
+    {
+      "name": "SWAY",
+      "controls": [
+        { "param": "Mode",     "widget": "switch" },
+        { "param": "Rate L",   "widget": "knob" },
+        { "param": "Depth L",  "widget": "knob" },
+        { "param": "Feedback", "widget": "knob" },
+
+        { "param": "Shape",    "widget": "switch" },
+        { "param": "Link",     "widget": "switch" },
+        { "param": "Output",   "widget": "knob" },
+
+        { "param": "Engage",   "widget": "switch" },
+        { "param": "Rate R",   "widget": "knob" },
+        { "param": "Depth R",  "widget": "knob" },
+        { "param": "Mix",      "widget": "knob" }
+      ]
+    },
+    {
+      "name": "BENT",
+      "controls": [
+        { "param": "Starve",    "widget": "knob" },
+        { "param": "Drunk",     "widget": "knob" },
+        { "param": "Jet Lock",  "widget": "knob" },
+        { "param": "Clk Bleed", "widget": "knob" },
+
+        { "param": "Neg FB",    "widget": "knob" },
+        { "param": "Leak",      "widget": "knob" },
+        { "param": "Stages",    "widget": "switch" },
+        { "param": "Bend",      "widget": "switch" }
+      ]
+    }
+  ]
+}

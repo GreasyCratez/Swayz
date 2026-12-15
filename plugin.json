@@ -1,0 +1,46 @@
+{
+  "name": "Swayz",
+  "manufacturer": "GreasyCratez",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "G4NC",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Modulation",
+  "shortName": "Swayz",
+  "knobs": [
+    {
+      "parameter": 2,
+      "label": "Rate L"
+    },
+    {
+      "parameter": 3,
+      "label": "Depth L"
+    },
+    {
+      "parameter": 8,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 7,
+      "label": "Feedback"
+    },
+    {
+      "parameter": 1,
+      "label": "Mode"
+    },
+    {
+      "parameter": 6,
+      "label": "Link"
+    }
+  ],
+  "file32": "VST/swayz-arm32.so",
+  "file64": "VST/swayz-arm64.so",
+  "description": "Stereo modulation filter: phaser, flanger and chorus with a separate rate and depth for the left and right side, feedback, mix, link, LFO shape and a click-free on / off, plus a BENT page of circuit-bent modulation tricks (starved battery, drunk and sticking LFO, BBD clock bleed and leak, inverted feedback, 4/6/12 stages). Two circles, LEFT and RIGHT, on one flat blue screen, with sine, triangle or square sweeps.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
